@@ -1,0 +1,81 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="#0A1B35">
+
+    <TextView
+        android:id="@+id/widget_clock"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="12:45"
+        android:textColor="#D6AD58"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/widget_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="التاريخ الهجري والميلادي"
+        android:textColor="#F4F0E7"
+        android:textSize="13sp"
+        android:gravity="center"
+        android:paddingTop="4dp"/>
+
+    <TextView
+        android:id="@+id/widget_location"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="الموقع: جارٍ التحديد"
+        android:textColor="#F4F0E7"
+        android:textSize="12sp"
+        android:gravity="center"
+        android:paddingTop="4dp"/>
+
+    <TextView
+        android:id="@+id/widget_next_prayer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="الصلاة القادمة: --:--"
+        android:textColor="#D6AD58"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:paddingTop="8dp"/>
+
+    <TextView
+        android:id="@+id/widget_prayer_times"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="الفجر | الظهر | العصر | المغرب | العشاء"
+        android:textColor="#F4F0E7"
+        android:textSize="11sp"
+        android:gravity="center"
+        android:paddingTop="8dp"/>
+
+    <TextView
+        android:id="@+id/widget_dhikr"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="سبحان الله"
+        android:textColor="#D6AD58"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:paddingTop="10dp"/>
+
+    <TextView
+        android:id="@+id/widget_salah"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="اللهم صل وسلم على نبينا محمد ﷺ"
+        android:textColor="#F4F0E7"
+        android:textSize="13sp"
+        android:gravity="center"
+        android:paddingTop="5dp"/>
+
+</LinearLayout>
